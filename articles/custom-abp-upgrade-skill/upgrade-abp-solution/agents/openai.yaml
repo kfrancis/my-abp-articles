@@ -1,0 +1,4 @@
+interface:
+  display_name: "Upgrade ABP Solution"
+  short_description: "Safely upgrade and validate an ABP solution"
+  default_prompt: "Use $upgrade-abp-solution to upgrade this ABP solution safely and validate the result."
